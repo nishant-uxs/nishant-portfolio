@@ -71,7 +71,7 @@ export default function Hero() {
 const SELECTED_PROJECTS = [
   {
     title: "KRYDO",
-    desc: "Stellar-native privacy identity with Soroban contracts, SIWS + ZK proofs, krydo.in, and 168+ tests.",
+    desc: "Stellar-native privacy identity with Soroban contracts, SIWS + ZK proofs, krydo.in, and 224 tests.",
     tech: ["TypeScript", "Stellar Soroban", "Express", "Firestore"],
     rating: "4.9"
   },

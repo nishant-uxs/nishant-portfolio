@@ -144,7 +144,7 @@ export const buildPersonJsonLd = () => ({
     "Honorable Mention — Stellar Buildathon Delhi",
     "LNMHacks 8.0 Finalist",
     "Top 20 — Kshitij 2026 (IIT Kharagpur)",
-    "NetCrypt 2026 presented & published (BlockForge)",
+    "NetCrypt 2026 presented; published in IEEE Xplore (BlockForge)",
   ],
 });
 

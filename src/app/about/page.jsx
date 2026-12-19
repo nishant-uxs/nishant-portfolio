@@ -72,7 +72,7 @@ export default function AboutPage() {
             <li>Rank 4 / 600+ — SIH Internal</li>
             <li>Honorable Mention — Stellar Buildathon Delhi</li>
             <li>LNMHacks 8.0 Finalist · Top 20 — Kshitij 2026 (IIT Kharagpur)</li>
-            <li>BlockForge presented and published at NetCrypt 2026</li>
+            <li>BlockForge presented at NetCrypt 2026 and published in IEEE Xplore</li>
           </ul>
         </section>
 

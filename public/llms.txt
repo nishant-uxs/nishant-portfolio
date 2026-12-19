@@ -28,7 +28,7 @@ This Nishant Agarwal is the Bennett University CSE student, GenZFEST winner, and
 ## Projects
 - Krydo — Stellar Soroban privacy identity; Honorable Mention, Stellar Buildathon Delhi (https://krydo.in, https://github.com/nishant-uxs/krydo-next)
 - CivicSense — Multi-portal civic platform (https://civic-sense-six.vercel.app)
-- BlockForge — Role-based assessment; NetCrypt 2026 presented & published (https://blockchain-labeval.onrender.com)
+- BlockForge — Role-based assessment; NetCrypt 2026, published in IEEE Xplore (https://blockchain-labeval.onrender.com)
 - TrustMesh — Stellar Soroban trust network (https://trust-mesh-taupe.vercel.app)
 
 ## Open source

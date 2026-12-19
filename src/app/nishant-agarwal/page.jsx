@@ -134,7 +134,7 @@ export default function NishantAgarwalPage() {
           <p>
             Nishant Agarwal contributes upstream fixes across observability, databases, and
             developer tooling — including ClickHouse, OpenTelemetry, Hardhat, viem, Mastra,
-            LiteLLM, Hyperlane, and Nethermind. See the full list on{" "}
+            Hyperlane, and Nethermind. See the full list on{" "}
             <a href="/open-source">Open source</a>.
           </p>
           <ul className="seo-doc-list">
@@ -154,7 +154,7 @@ export default function NishantAgarwalPage() {
             <li>Honorable Mention — Stellar Buildathon Delhi (Krydo)</li>
             <li>Finalist — LNMHacks 8.0 (Top 30 / 150+)</li>
             <li>Top 20 — Tech Triad, IIT Kharagpur (Kshitij 2026)</li>
-            <li>Presented &amp; published — NetCrypt 2026 (BlockForge)</li>
+            <li>Published in IEEE Xplore — NetCrypt 2026 (BlockForge)</li>
           </ul>
         </section>
 

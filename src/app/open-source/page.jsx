@@ -70,7 +70,7 @@ const contributions = [
 export const metadata = {
   title: "Nishant Agarwal Open Source — ClickHouse, OpenTelemetry, Hardhat",
   description:
-    "Open-source contributions by Nishant Agarwal (nishant-uxs): ClickHouse, OpenTelemetry, Nethermind, Hardhat, viem, Mastra, Hyperlane, and LiteLLM.",
+    "Open-source contributions by Nishant Agarwal (nishant-uxs): ClickHouse, OpenTelemetry, Nethermind, Hardhat, viem, Mastra, and Hyperlane.",
   keywords: [
     "Nishant Agarwal open source",
     "Nishant Agarwal ClickHouse",

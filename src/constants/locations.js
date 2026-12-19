@@ -34,7 +34,7 @@ const WORK_LOCATION = {
           description: [
             "Krydo is Stellar-native privacy identity by Nishant Agarwal. Verifiers check ZK sigma predicates without seeing raw claims.",
             "3 Soroban contracts (Authority, Credentials, Audit) on testnet, SIWS wallet auth, optional SIWE (Ethereum) login, hybrid on-chain hashes + Firestore query layer.",
-            "8 API route modules (~36 endpoints), JWT + Zod, rate limiting, Helmet/CORS. Web app (11 pages at krydo.in), Android v0.28 (13 screens), 168+ Vitest tests. Stack: TypeScript, Node.js, Express, Stellar Soroban, Firestore.",
+            "8 API route modules (~36 endpoints), JWT + Zod, rate limiting, Helmet/CORS. Web app (11 pages at krydo.in), Android v0.28 (13 screens), 224 Vitest tests. Stack: TypeScript, Node.js, Express, Stellar Soroban, Firestore.",
           ],
         },
         {
@@ -84,7 +84,7 @@ const WORK_LOCATION = {
           position: "top-5 right-10",
           description: [
             "BlockForge is a decentralized academic assessment platform. Lab submissions live on IPFS with content IDs stored on-chain, cutting storage cost by about 92%.",
-            "Modular Solidity contracts, Express backend, React frontend, and MetaMask. Paper accepted at NetCrypt 2026.",
+            "Modular Solidity contracts, Express backend, React frontend, and MetaMask. Paper published in IEEE Xplore (NETCRYPT 2026).",
             "Live: blockchain-labeval.onrender.com",
           ],
         },
