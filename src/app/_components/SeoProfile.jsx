@@ -18,7 +18,7 @@ export function SeoProfile() {
       <h2>Experience</h2>
       <ul>
         <li>
-          Software Engineer Intern (Full-Stack / Backend) — Digital South Trust (Mar 2026 – Jul
+          Web3 Blockchain Developer Intern — Digital South Trust (Mar 2026 – Jul
           2026)
         </li>
         <li>

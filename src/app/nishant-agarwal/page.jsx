@@ -108,7 +108,7 @@ export default function NishantAgarwalPage() {
               Role: {person.jobTitle}
             </li>
             <li>
-              Internship: Software Engineer Intern (Full-Stack / Backend) — Digital South Trust
+              Internship: Web3 Blockchain Developer Intern — Digital South Trust
               (Mar–Jul 2026)
             </li>
             <li>
