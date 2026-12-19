@@ -7,20 +7,10 @@ export function SeoProfile() {
       <h1>Nishant Agarwal — Backend & Full-Stack Engineer | Bennett University | nishantx.in</h1>
       <p>{person.headline}</p>
       <p>{person.description}</p>
-      <p>{person.disambiguation}</p>
-      <p>
-        Official website of Nishant Agarwal ({SITE_URL}): backend engineer, full-stack engineer,
-        open source contributor, Bennett University CSE student from Greater Noida, India. Also
-        known as nishant-uxs and nishant.agarwal__. Search identifiers: Nishant Agarwal Bennett,
-        Nishant Agarwal Krydo, Nishant Agarwal ClickHouse, Nishant Agarwal OpenTelemetry, Nishant
-        Agarwal GenZFEST, Nishant Agarwal Digital South Trust.
-      </p>
+      <p>Official website of Nishant Agarwal ({SITE_URL}). On GitHub as nishant-uxs.</p>
       <h2>Experience</h2>
       <ul>
-        <li>
-          Web3 Blockchain Developer Intern — Digital South Trust (Mar 2026 – Jul
-          2026)
-        </li>
+        <li>Web3 Blockchain Developer Intern — Digital South Trust (Mar 2026 – Jul 2026)</li>
         <li>
           Open source contributor across ClickHouse, OpenTelemetry, Hardhat, viem, Mastra,
           Hyperlane, and Nethermind
@@ -45,18 +35,17 @@ export function SeoProfile() {
       </ul>
       <h2>Contact Nishant Agarwal</h2>
       <p>
-        Email <a href={`mailto:${person.email}`}>{person.email}</a>. Phone {person.phone}. GitHub{" "}
+        Email <a href={`mailto:${person.email}`}>{person.email}</a>. GitHub{" "}
         <a href={person.github}>{person.github}</a>. LinkedIn{" "}
-        <a href={person.linkedin}>{person.linkedin}</a>. Instagram of Nishant Agarwal{" "}
-        <a href={INSTAGRAM_URL}>Nishant Agarwal Instagram @nishant.agarwal__</a> ({INSTAGRAM_URL}).
-        Resume <a href={person.resumePath}>Nishant Agarwal Resume PDF</a>.
+        <a href={person.linkedin}>{person.linkedin}</a>. Instagram{" "}
+        <a href={INSTAGRAM_URL}>@nishant.agarwal__</a>. <a href={person.resumePath}>Resume (PDF)</a>
+        .
       </p>
       <nav>
         <a href="/nishant-agarwal">Nishant Agarwal profile</a>
         <a href="/about">About Nishant Agarwal</a>
         <a href="/projects">Projects by Nishant Agarwal</a>
         <a href="/open-source">Open source by Nishant Agarwal</a>
-        <a href={INSTAGRAM_URL}>Nishant Agarwal Instagram</a>
         <a href="/">Interactive macOS portfolio</a>
       </nav>
     </section>

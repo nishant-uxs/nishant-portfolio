@@ -51,7 +51,6 @@ export default function AboutPage() {
             OpenTelemetry, Hardhat, viem, Mastra, and Hyperlane. He studies {person.degree} at{" "}
             {person.university}. Also known as nishant-uxs.
           </p>
-          <p className="seo-doc-muted">{person.disambiguation}</p>
         </section>
 
         <section>
@@ -64,10 +63,7 @@ export default function AboutPage() {
         <section>
           <h2>Experience & recognition</h2>
           <ul className="seo-doc-list">
-            <li>
-              Web3 Blockchain Developer Intern — Digital South Trust (Mar 2026 – Jul
-              2026)
-            </li>
+            <li>Web3 Blockchain Developer Intern — Digital South Trust (Mar 2026 – Jul 2026)</li>
             <li>Winner — GenZFEST Hacktoberfest Agra 2026</li>
             <li>Rank 4 / 600+ — SIH Internal</li>
             <li>Honorable Mention — Stellar Buildathon Delhi</li>

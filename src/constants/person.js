@@ -5,7 +5,7 @@ export const person = {
   headline:
     "Nishant Agarwal is a backend & full-stack engineer and B.Tech CSE student at Bennett University (Greater Noida). Web3 Blockchain Developer Intern at Digital South Trust. Open source: ClickHouse, OpenTelemetry, Hardhat, viem, Mastra, Hyperlane. Official site: nishantx.in.",
   description:
-    "Nishant Agarwal is a backend and full-stack engineer from Greater Noida, India, and a B.Tech CSE student at Bennett University (CGPA 8.86/10.0). Also known online as nishant-uxs and nishant.agarwal__. He ships production APIs, privacy identity systems, and open-source fixes. He interned as a Web3 Blockchain Developer Intern at Digital South Trust (Mar–Jul 2026). Open-source work spans ClickHouse, OpenTelemetry, Hardhat, viem, Mastra, Hyperlane, and Nethermind. Winner of GenZFEST Hacktoberfest Agra 2026; Rank 4 / 600+ at SIH Internal; Honorable Mention at Stellar Buildathon Delhi; LNMHacks 8.0 Finalist; Top 20 at Kshitij 2026 (IIT Kharagpur). Projects include Krydo (Stellar Soroban privacy identity at krydo.in), CivicSense, and BlockForge (presented at NetCrypt 2026 and published in IEEE Xplore). Official website: https://www.nishantx.in.",
+    "Nishant Agarwal is a backend and full-stack engineer from Greater Noida, India, and a B.Tech CSE student at Bennett University (CGPA 8.86/10.0). He ships production APIs, privacy identity systems, and open-source fixes. He interned as a Web3 Blockchain Developer Intern at Digital South Trust (Mar–Jul 2026). Merged open-source work spans ClickHouse, OpenTelemetry, Mastra, Nethermind, Hardhat, and Hyperlane. Winner of GenZFEST Hacktoberfest Agra 2026; Rank 4 / 600+ at SIH Internal; Honorable Mention at Stellar Buildathon Delhi; LNMHacks 8.0 Finalist; Top 20 at Kshitij 2026 (IIT Kharagpur). Projects include Krydo (Stellar Soroban privacy identity at krydo.in), CivicSense, and BlockForge (presented at NetCrypt 2026 and published in IEEE Xplore). Official website: https://www.nishantx.in.",
   location: "Greater Noida, India",
   university: "Bennett University",
   degree: "B.Tech Computer Science Engineering",
@@ -17,8 +17,6 @@ export const person = {
   instagram: "https://www.instagram.com/nishant.agarwal__/",
   resumePath: "/files/resume.pdf",
   photo: "/images/profile.webp",
-  disambiguation:
-    "Not to be confused with other professionals named Nishant Agarwal. This Nishant Agarwal is the Bennett University CSE student, Digital South Trust Web3 Blockchain Developer Intern, GenZFEST winner, and author of the nishantx.in macOS portfolio.",
 };
 
 export const featuredProjects = [
@@ -29,7 +27,7 @@ export const featuredProjects = [
     stack: "TypeScript, Node.js, Express, Stellar Soroban, Firestore",
     period: "Jan 2026 – Present",
     description:
-      "Privacy identity on Stellar: 3 Soroban contracts, SIWS + ZK sigma proofs, hybrid Firestore layer, 36 API endpoints, web/mobile apps, 224 Vitest tests. Honorable Mention, Stellar Buildathon Delhi.",
+      "Privacy identity on Stellar: 3 Soroban contracts, SIWS + ZK sigma proofs, hybrid Firestore layer, 8 API route modules, web/mobile apps, 224 Vitest tests. Honorable Mention, Stellar Buildathon Delhi.",
   },
   {
     name: "CivicSense",

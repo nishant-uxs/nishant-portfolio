@@ -66,8 +66,8 @@ export default function NishantAgarwalPage() {
         <p className="seo-doc-kicker">Official profile · nishantx.in</p>
         <h1>Nishant Agarwal</h1>
         <p className="seo-doc-lead">
-          Backend &amp; Full-Stack Engineer · B.Tech CSE, Bennett University · Greater Noida,
-          India · GitHub <strong>nishant-uxs</strong>
+          Backend &amp; Full-Stack Engineer · B.Tech CSE, Bennett University · Greater Noida, India
+          · GitHub <strong>nishant-uxs</strong>
         </p>
 
         <p>
@@ -81,7 +81,6 @@ export default function NishantAgarwalPage() {
         </p>
 
         <p>{person.description}</p>
-        <p className="seo-doc-muted">{person.disambiguation}</p>
 
         <section>
           <h2>Search this Nishant Agarwal</h2>
@@ -104,12 +103,9 @@ export default function NishantAgarwalPage() {
             <li>
               Education: {person.degree}, {person.university}, {person.location} (CGPA 8.86/10.0)
             </li>
+            <li>Role: {person.jobTitle}</li>
             <li>
-              Role: {person.jobTitle}
-            </li>
-            <li>
-              Internship: Web3 Blockchain Developer Intern — Digital South Trust
-              (Mar–Jul 2026)
+              Internship: Web3 Blockchain Developer Intern — Digital South Trust (Mar–Jul 2026)
             </li>
             <li>
               Website: <a href="/">https://www.nishantx.in</a>
@@ -134,8 +130,7 @@ export default function NishantAgarwalPage() {
           <p>
             Nishant Agarwal contributes upstream fixes across observability, databases, and
             developer tooling — including ClickHouse, OpenTelemetry, Hardhat, viem, Mastra,
-            Hyperlane, and Nethermind. See the full list on{" "}
-            <a href="/open-source">Open source</a>.
+            Hyperlane, and Nethermind. See the full list on <a href="/open-source">Open source</a>.
           </p>
           <ul className="seo-doc-list">
             {featuredProjects.map((project) => (
@@ -168,8 +163,7 @@ export default function NishantAgarwalPage() {
             <div>
               <h3>Where does Nishant Agarwal study?</h3>
               <p>
-                Nishant Agarwal studies {person.degree} at {person.university},{" "}
-                {person.location}.
+                Nishant Agarwal studies {person.degree} at {person.university}, {person.location}.
               </p>
             </div>
             <div>

@@ -21,8 +21,7 @@ export const INSTAGRAM_URL =
   process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
   person.instagram ||
   "https://www.instagram.com/nishant.agarwal__/";
-export const DEVTO_URL =
-  process.env.NEXT_PUBLIC_DEVTO_URL || "https://dev.to/agarwalnishant812";
+export const DEVTO_URL = process.env.NEXT_PUBLIC_DEVTO_URL || "https://dev.to/agarwalnishant812";
 export const EMAIL = process.env.NEXT_PUBLIC_EMAIL || person.email;
 export const GOOGLE_SITE_VERIFICATION = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 
@@ -107,7 +106,6 @@ export const buildPersonJsonLd = () => ({
   url: SITE_URL,
   image: absoluteUrl("/images/profile.webp"),
   email: EMAIL,
-  telephone: person.phone,
   jobTitle: person.jobTitle,
   description: person.description,
   nationality: "Indian",
